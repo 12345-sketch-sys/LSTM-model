@@ -1,3 +1,5 @@
+# 因檔案過大所以上傳到Youtube(影片連結：https://youtu.be/EX3wfRSM8HI )
+
 # 1. 資料來源：本次使用資料來源於TriNetx
 # 2. 研究目標：透過2個cohort 的資料來訓練LSTM這個AI模型後，在計算平均絕對誤差(Mean Absolute Error, MAE)和均方根誤差(Root Mean Square Error, RMSE)的準確度。
 # 3. 分析：
